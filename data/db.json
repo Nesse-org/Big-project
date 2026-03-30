@@ -1,0 +1,99 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Admin User",
+      "email": "admin@academy.com",
+      "password": "123456",
+      "role": "admin",
+      "avatar": "https://i.pravatar.cc/150?img=12",
+      "createdAt": "2026-03-16"
+    },
+    {
+      "id": "2",
+      "name": "Ali Valiyev",
+      "email": "ali@gmail.com",
+      "password": "123456",
+      "role": "student",
+      "avatar": "https://i.pravatar.cc/150?img=13",
+      "createdAt": "2026-03-16"
+    },
+    {
+      "id": "3",
+      "name": "Madina Karimova",
+      "email": "madina@gmail.com",
+      "password": "123456",
+      "role": "student",
+      "avatar": "https://i.pravatar.cc/150?img=14",
+      "createdAt": "2026-03-16"
+    }
+  ],
+  "courses": [
+    {
+      "id": "27a1",
+      "title": "b",
+      "category": "Frontend",
+      "price": -999,
+      "status": "active"
+    },
+    {
+      "id": "d48e",
+      "title": "shahlo",
+      "category": "Mobile",
+      "price": 444,
+      "status": "draft"
+    },
+    {
+      "id": "fc33",
+      "title": "discord",
+      "category": "Frontend",
+      "price": 444,
+      "status": "draft"
+    }
+  ],
+  "categories": [
+    {
+      "id": "1",
+      "name": "Frontend"
+    },
+    {
+      "id": "2",
+      "name": "Backend"
+    },
+    {
+      "id": "3",
+      "name": "Design"
+    },
+    {
+      "id": "4",
+      "name": "Mobile"
+    }
+  ],
+  "enrollments": [
+    {
+      "id": "1",
+      "userId": 2,
+      "courseId": 1,
+      "progress": 35,
+      "status": "learning",
+      "enrolledAt": "2026-03-16"
+    },
+    {
+      "id": "2",
+      "userId": 2,
+      "courseId": 2,
+      "progress": 80,
+      "status": "learning",
+      "enrolledAt": "2026-03-16"
+    },
+    {
+      "id": "3",
+      "userId": 3,
+      "courseId": 7,
+      "progress": 20,
+      "status": "learning",
+      "enrolledAt": "2026-03-16"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

@@ -1,0 +1,103 @@
+.wrapper {
+  padding: 20px;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 30px;
+  background: white;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+}
+
+/* LEFT */
+.left {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.image {
+  width: 100%;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+/* RIGHT */
+.right {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #1c3557;
+}
+
+.description {
+  color: #516681;
+  line-height: 1.6;
+}
+
+/* META */
+.meta {
+  display: flex;
+  gap: 16px;
+  font-size: 14px;
+  color: #6b7a90;
+}
+
+/* GRID */
+.infoGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  font-weight: 600;
+  color: #234064;
+}
+
+/* PRICE */
+.priceBox {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.price {
+  font-size: 26px;
+  font-weight: 700;
+  color: #2f80ed;
+}
+
+.oldPrice {
+  text-decoration: line-through;
+  color: #9aa7b8;
+}
+
+/* BUTTON */
+.buyBtn {
+  margin-top: 10px;
+  padding: 14px;
+  border: none;
+  border-radius: 10px;
+  background: #2f80ed;
+  color: white;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.buyBtn:hover {
+  opacity: 0.9;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .container {
+    grid-template-columns: 1fr;
+  }
+}
